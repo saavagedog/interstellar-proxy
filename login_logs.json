@@ -1,0 +1,383 @@
+{
+  "logs": [
+    {
+      "timestamp": "2026-01-13T23:02:46.096Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "bd123896030fabd869ad117b6b4898ec"
+    },
+    {
+      "timestamp": "2026-01-13T23:02:56.616Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "ebfc28f17aecb9bfd0b82bd312f1d9e5"
+    },
+    {
+      "timestamp": "2026-01-13T23:03:01.430Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "d62281dc07630d753249e9b53de69646"
+    },
+    {
+      "timestamp": "2026-01-13T23:03:03.176Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "3605fb4b7a5cac1e7cf6b41b0043b5e9"
+    },
+    {
+      "timestamp": "2026-01-14T00:52:10.316Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "0cfdbbc07842f428e03ea0ca2194233e"
+    },
+    {
+      "timestamp": "2026-01-14T00:52:21.474Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "7a2a5fd572c2ca82f273bf5e6d3738ce"
+    },
+    {
+      "timestamp": "2026-01-14T00:52:23.958Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "ad653972da86b482ec328f612b3dea2e"
+    },
+    {
+      "timestamp": "2026-01-14T00:56:40.696Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "eda4abc0fbb3ad6e6bef4745c9d29666"
+    },
+    {
+      "timestamp": "2026-01-14T00:56:48.274Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "497debfca66d711c8c4d92d1959810b5"
+    },
+    {
+      "timestamp": "2026-01-14T00:56:48.277Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "69a213435363b6ebb0fa03b0697678d2"
+    },
+    {
+      "timestamp": "2026-01-14T00:57:46.279Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "ba6002fe304906b634054d8ca1a1b420"
+    },
+    {
+      "timestamp": "2026-01-14T00:57:46.297Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "2751905d21fb3d661bbb910429c3a2f8"
+    },
+    {
+      "timestamp": "2026-01-14T00:57:50.175Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "cdfd05c97b497eafe6a874a8e1b53478"
+    },
+    {
+      "timestamp": "2026-01-14T00:57:50.181Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "4e3ebb9c1c817c9dd9fb31e3d1da6918"
+    },
+    {
+      "timestamp": "2026-01-14T00:58:01.239Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "1d4f070e29500aa97ba84698cfc010fb"
+    },
+    {
+      "timestamp": "2026-01-14T00:58:01.241Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "a14451b46764d99d6c00527fa44722a7"
+    },
+    {
+      "timestamp": "2026-01-14T00:58:23.648Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "6adea73e1228e65a51f9923d607df94a"
+    },
+    {
+      "timestamp": "2026-01-14T00:58:23.649Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "542b2d91a890a4c260fbbf991159317b"
+    },
+    {
+      "timestamp": "2026-01-14T00:58:34.167Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "dbd588a1ee6511b7130b4fa6eccbf725"
+    },
+    {
+      "timestamp": "2026-01-14T00:58:34.169Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "3db0dc58a2d6e6ec0ea54677810668c1"
+    },
+    {
+      "timestamp": "2026-01-14T01:00:06.592Z",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "b7d2063b93c955b9bad4ecdd8c8c33e0"
+    },
+    {
+      "timestamp": "2026-01-14T01:00:12.599Z",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "31c3e21c28298e2a5fdb51a7b4d7e8c3"
+    },
+    {
+      "timestamp": "2026-01-14T01:00:12.606Z",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "30e8731590f2f5d74a15b03e6443345a"
+    },
+    {
+      "timestamp": "2026-01-14T01:00:23.463Z",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "66c64988fd8c7aad4bfab9e0967cded8"
+    },
+    {
+      "timestamp": "2026-01-14T01:00:23.471Z",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "54c20fd15739f5f3211f1ea5ded3c1eb"
+    },
+    {
+      "timestamp": "2026-01-14T01:00:53.628Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "ec69ccc47bc45bc067fbcdc0b6f81f63"
+    },
+    {
+      "timestamp": "2026-01-14T01:01:06.594Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "ccb23287ac46e7547a52cca838d5f055"
+    },
+    {
+      "timestamp": "2026-01-14T01:01:06.596Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "33be37ea9f65ec4e433232084c84312e"
+    },
+    {
+      "timestamp": "2026-01-14T01:02:19.941Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "adb4f2b263462993a8ef4ba1bc5d760e"
+    },
+    {
+      "timestamp": "2026-01-14T01:02:29.569Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "33e53af64cb283ee0b598501e76cb4e9"
+    },
+    {
+      "timestamp": "2026-01-14T01:02:29.575Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "148029bd7a114f3edb5a9fc972872ac2"
+    },
+    {
+      "timestamp": "2026-01-14T01:02:50.993Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "dc684f3e36ab7366e465edda88be8696"
+    },
+    {
+      "timestamp": "2026-01-14T01:02:50.995Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "d21b3954d8d2117e882d0f5661a3a69f"
+    },
+    {
+      "timestamp": "2026-01-14T01:06:37.780Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "e21326c78b0144ebb0fafc252939cc97"
+    },
+    {
+      "timestamp": "2026-01-14T01:06:37.786Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "5dccda8afa2ead42f31c2dd3b9c79331"
+    },
+    {
+      "timestamp": "2026-01-14T01:06:44.842Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "f8c80a3392f329ce8626f595bce58572"
+    },
+    {
+      "timestamp": "2026-01-14T01:06:44.846Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "d9751179d44eba0d3e9bfbd3fd105dbc"
+    },
+    {
+      "timestamp": "2026-01-14T01:11:36.141Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "d2de4180c66a37ca8b6ca6c8417fecec"
+    },
+    {
+      "timestamp": "2026-01-14T01:11:36.154Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "5dfc1d8f576da4ce882313ff5ab3aadd"
+    },
+    {
+      "timestamp": "2026-01-14T01:12:31.255Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "2695e84bde4aa393d84c6c9e860b0bc1"
+    },
+    {
+      "timestamp": "2026-01-14T01:12:45.591Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "failed_attempt",
+      "successful": false,
+      "endpoint": "/",
+      "sessionId": "6e563c56cd13c489895967442e2aa8bc"
+    },
+    {
+      "timestamp": "2026-01-14T01:12:45.593Z",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "username": "admin",
+      "successful": true,
+      "endpoint": "/",
+      "sessionId": "8e9f4157de1487628e59a815312eeda5"
+    }
+  ],
+  "bannedIPs": []
+}
